@@ -49,7 +49,7 @@ langgraph = ["langgraph>=0.2"]
 # install — and especially the shallow verifier (INV-2) — never pulls them in.
 postgres = ["psycopg[binary]>=3.1"]
 s3 = ["boto3>=1.34"]
-hsm = ["python-pkcs11>=0.7"]
+hsm = ["python-pkcs11>=0.10.1"]
 
 [project.scripts]
 openwright = "openwright.cli:main"
