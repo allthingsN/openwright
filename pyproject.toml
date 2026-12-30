@@ -26,7 +26,7 @@ classifiers = [
 # run in isolation (FR-VER-03). Everything else below supports producing
 # evidence; the verifier does not need it.
 dependencies = [
-    "pydantic>=2.7,<3",
+    "pydantic>=2.14.4,<3",
     "cryptography>=42",
     "pyyaml>=6",
     "jsonschema>=4.20",
