@@ -1,7 +1,7 @@
 # OpenWright container image (NFR-PORT-02). Self-hosted; no hosted dependency.
 # Build:  docker build -t openwright .
 # Run:    docker run --rm openwright demo
-FROM python:3.13-slim AS base
+FROM python:3.15-slim AS base
 
 ENV PYTHONUNBUFFERED=1 \
     PIP_NO_CACHE_DIR=1 \
